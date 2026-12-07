@@ -400,7 +400,7 @@ export default function App() {
                   </div>
                 </div>
 
-                <p className="weekday">SUNDAY · 26 JANUARY 2027</p>
+                <p className="weekday">Tuesday · 26 JANUARY 2027</p>
 
                 <div className="detail-row">
                   <div className="detail-icon">
